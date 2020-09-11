@@ -5,10 +5,9 @@ const INITIAL_STATE = {
     collection: null,
     loading: false,
     error: false
-
 }
 
-export const adminReducer = (state = INITIAL_STATE, action) => {
+export const collectionReducer = (state = INITIAL_STATE, action) => {
     switch (action.type) {
         case AdminTypes.FETCH_ADMIN_COLLECTION:
             return {
@@ -31,3 +30,4 @@ export const adminReducer = (state = INITIAL_STATE, action) => {
             return state;
     }
 }
+
